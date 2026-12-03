@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the thesis."
+type: software
+title: "Parameter-Efficient Adaptation of Facial Expression Recognition Models for Driver Monitoring"
+abstract: "Code of an MSc thesis that adapts a FER+-trained ViT-B/16 to the KMU-FED driver dataset by full fine-tuning, a linear probe, AdaptFormer and LoRA, and compares their accuracy and adaptation cost."
+authors:
+  - family-names: Tiwari
+    given-names: Ayush
+repository-code: "https://github.com/headless-start/parameter-efficient-dfer"
+url: "https://huggingface.co/headless-start/parameter-efficient-dfer"
+license: MIT
+keywords:
+  - facial expression recognition
+  - driver monitoring
+  - vision transformer
+  - parameter-efficient fine-tuning
+  - LoRA
+  - AdaptFormer
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Parameter-Efficient Adaptation of Facial Expression Recognition Models for Driver Monitoring"
+  authors:
+    - family-names: Tiwari
+      given-names: Ayush
+  institution:
+    name: "Brandenburgische Technische Universität Cottbus-Senftenberg"
+    city: Cottbus
+    country: DE
+  year: 2026
+  month: 11
