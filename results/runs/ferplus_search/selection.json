@@ -1,0 +1,19 @@
+{
+  "stage": "ferplus_search",
+  "recipe": {
+    "stage": "ferplus_search",
+    "learning_rates": [
+      1e-05,
+      3e-05,
+      0.0001
+    ],
+    "export_note": "Translated historical selection records for plotting, not resume."
+  },
+  "selected": {
+    "epoch": 28,
+    "val_accuracy": 0.9436127744510978,
+    "val_uar": 0.8422065711699508,
+    "val_loss": 0.16450884051903517,
+    "lr": 1e-05
+  }
+}

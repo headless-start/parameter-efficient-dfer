@@ -1,0 +1,380 @@
+{
+  "fold": 1,
+  "best_epoch": 28,
+  "history": [
+    {
+      "epoch": 1,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 2,
+      "accuracy": 0.7636363636363637
+    },
+    {
+      "epoch": 3,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 4,
+      "accuracy": 0.7272727272727273
+    },
+    {
+      "epoch": 5,
+      "accuracy": 0.6272727272727273
+    },
+    {
+      "epoch": 6,
+      "accuracy": 0.7272727272727273
+    },
+    {
+      "epoch": 7,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 8,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 9,
+      "accuracy": 0.7272727272727273
+    },
+    {
+      "epoch": 10,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 11,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 12,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 13,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 14,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 15,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 16,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 17,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 18,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 19,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 20,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 21,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 22,
+      "accuracy": 0.7636363636363637
+    },
+    {
+      "epoch": 23,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 24,
+      "accuracy": 0.7272727272727273
+    },
+    {
+      "epoch": 25,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 26,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 27,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 28,
+      "accuracy": 0.7727272727272727
+    },
+    {
+      "epoch": 29,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 30,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 31,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 32,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 33,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 34,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 35,
+      "accuracy": 0.7272727272727273
+    },
+    {
+      "epoch": 36,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 37,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 38,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 39,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 40,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 41,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 42,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 43,
+      "accuracy": 0.7363636363636363
+    },
+    {
+      "epoch": 44,
+      "accuracy": 0.7454545454545455
+    },
+    {
+      "epoch": 45,
+      "accuracy": 0.7636363636363637
+    },
+    {
+      "epoch": 46,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 47,
+      "accuracy": 0.7636363636363637
+    },
+    {
+      "epoch": 48,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 49,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 50,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 51,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 52,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 53,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 54,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 55,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 56,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 57,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 58,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 59,
+      "accuracy": 0.7545454545454545
+    },
+    {
+      "epoch": 60,
+      "accuracy": 0.7545454545454545
+    }
+  ],
+  "metrics": {
+    "n": 110,
+    "labels_scored": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "accuracy": 0.7727272727272727,
+    "uar": 0.7947577276524646,
+    "macro_f1": 0.7931800221273905,
+    "weighted_f1": 0.7711937296147822,
+    "per_class": {
+      "angry": {
+        "precision": 1.0,
+        "recall": 0.8947368421052632,
+        "f1": 0.9444444444444444,
+        "support": 19
+      },
+      "disgust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      "fear": {
+        "precision": 0.4117647058823529,
+        "recall": 0.35,
+        "f1": 0.3783783783783784,
+        "support": 20
+      },
+      "happy": {
+        "precision": 0.4583333333333333,
+        "recall": 0.5238095238095238,
+        "f1": 0.4888888888888889,
+        "support": 21
+      },
+      "sad": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9473684210526315,
+        "support": 18
+      },
+      "surprise": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 20
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        13,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n       angry       1.00      0.89      0.94        19\n     disgust       1.00      1.00      1.00        12\n        fear       0.41      0.35      0.38        20\n       happy       0.46      0.52      0.49        21\n         sad       0.90      1.00      0.95        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.77       110\n   macro avg       0.80      0.79      0.79       110\nweighted avg       0.77      0.77      0.77       110\n"
+  },
+  "recipe": {
+    "version": 2,
+    "stage": "kmufed",
+    "method": "linear_probe",
+    "values": {
+      "lr": 0.001
+    },
+    "data": "data/kmufed_cropped",
+    "checkpoint_sha256": "3094f103c17bd13558f960c22b91ed3316679cadeab88ba269d862019c4dd58a",
+    "seed": 42,
+    "epochs": 60,
+    "batch_size": 32,
+    "workers": 4,
+    "device": "cuda",
+    "amp": true,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "checkpoint_sha256": "9effc75918350f63f9b2c1f11364905bf62edaea3181bd0ccef295f0d590848d",
+  "export_note": "Plot-compatible schema translation of recorded fit; not a new or resumable training run."
+}

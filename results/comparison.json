@@ -1,0 +1,34 @@
+[
+  {
+    "method": "full_ft",
+    "configuration": "full_ft__lr3.0e-05",
+    "accuracy_mean_pct": 97.54545454545453,
+    "accuracy_sample_sd_pct": 4.1116198528692705,
+    "weighted_f1_pooled_pct": 97.54231839217354,
+    "trainable_parameters": 85803270
+  },
+  {
+    "method": "linear_probe",
+    "configuration": "linear_probe__lr3.0e-03",
+    "accuracy_mean_pct": 93.27272727272727,
+    "accuracy_sample_sd_pct": 6.832644593389708,
+    "weighted_f1_pooled_pct": 93.222862806565,
+    "trainable_parameters": 4614
+  },
+  {
+    "method": "adaptformer",
+    "configuration": "adaptformer__lr1.0e-03__bottleneck0064",
+    "accuracy_mean_pct": 98.45454545454547,
+    "accuracy_sample_sd_pct": 2.426135624393708,
+    "weighted_f1_pooled_pct": 98.45429448378789,
+    "trainable_parameters": 1194246
+  },
+  {
+    "method": "lora",
+    "configuration": "lora__lr1.0e-03__rank0004",
+    "accuracy_mean_pct": 99.0,
+    "accuracy_sample_sd_pct": 2.5873180855923095,
+    "weighted_f1_pooled_pct": 98.99762001729971,
+    "trainable_parameters": 152070
+  }
+]

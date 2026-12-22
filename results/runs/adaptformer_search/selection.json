@@ -1,0 +1,46 @@
+{
+  "stage": "kmufed_search",
+  "method": "adaptformer",
+  "selected_learning_rate": 0.001,
+  "selected": {
+    "config_id": "adaptformer__lr1.0e-03__bottleneck0064",
+    "values": {
+      "bottleneck": 64,
+      "lr": 0.001,
+      "reduction_factor": 12
+    },
+    "trainable_params": 1194246,
+    "mean_accuracy": 0.9845454545454546,
+    "cell_dir": "outputs/search__adaptformer__src-ferplus__seed42/cells/adaptformer__lr1.0e-03__bottleneck0064"
+  },
+  "recipe": {
+    "version": 2,
+    "stage": "kmufed",
+    "method": "adaptformer",
+    "values": {
+      "bottleneck": 64,
+      "lr": 0.0003,
+      "reduction_factor": 12
+    },
+    "data": "data/kmufed_cropped",
+    "checkpoint_sha256": "3094f103c17bd13558f960c22b91ed3316679cadeab88ba269d862019c4dd58a",
+    "seed": 42,
+    "epochs": 60,
+    "batch_size": 32,
+    "workers": 4,
+    "device": "cuda",
+    "amp": true,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}

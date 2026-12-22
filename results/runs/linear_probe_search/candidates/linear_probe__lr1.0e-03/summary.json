@@ -1,0 +1,51 @@
+{
+  "config_id": "linear_probe__lr1.0e-03",
+  "method": "linear_probe",
+  "values": {
+    "lr": 0.001
+  },
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "parameters": {
+    "trainable": 4614,
+    "total": 85803270
+  },
+  "recipe": {
+    "version": 2,
+    "stage": "kmufed",
+    "method": "linear_probe",
+    "values": {
+      "lr": 0.001
+    },
+    "data": "data/kmufed_cropped",
+    "checkpoint_sha256": "3094f103c17bd13558f960c22b91ed3316679cadeab88ba269d862019c4dd58a",
+    "seed": 42,
+    "epochs": 60,
+    "batch_size": 32,
+    "workers": 4,
+    "device": "cuda",
+    "amp": true,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}

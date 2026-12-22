@@ -1,0 +1,4639 @@
+{
+  "weight_repository": "https://huggingface.co/headless-start/parameter-efficient-dfer",
+  "note": "Selected checkpoints for the four thesis strategies; hosted paths resolve at revision 055ef34b156c854ca8862b4d75b9e27ebc046e9b. Verify downloaded bytes against checkpoint_sha256.",
+  "models": [
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 0,
+      "retained_epoch": 3,
+      "checkpoint_sha256": "7c786a73982b920eeaccac8cc1ec2b5ec10c532eb0ad61eaf8a6c0729020383b",
+      "hosted_checkpoint": "stage2/full_ft/fold_00/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 1,
+      "retained_epoch": 7,
+      "checkpoint_sha256": "5f8673ceb93aa0aebf063f7ba98e4a96696a2abf0f3c54fefa83da550d414127",
+      "hosted_checkpoint": "stage2/full_ft/fold_01/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 2,
+      "retained_epoch": 2,
+      "checkpoint_sha256": "7207fbf177342530892b4dc43b3d2f1667f4c2669d4d8c158da9b7098c118a4a",
+      "hosted_checkpoint": "stage2/full_ft/fold_02/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 3,
+      "retained_epoch": 10,
+      "checkpoint_sha256": "2892e9fe37c055d223370665b4c5a4b2ca92363be9def07e21d4d43ddab8b37e",
+      "hosted_checkpoint": "stage2/full_ft/fold_03/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 4,
+      "retained_epoch": 12,
+      "checkpoint_sha256": "23ea02998ad1e5bdea3b7f3df85062238e995d9b4ad92a46be65bb0f1898dfaa",
+      "hosted_checkpoint": "stage2/full_ft/fold_04/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9,
+        "uar": 0.8523391812865496,
+        "macro_f1": 0.8387706855791962,
+        "weighted_f1": 0.8795744680851063,
+        "per_class": {
+          "angry": {
+            "precision": 0.6428571428571429,
+            "recall": 0.9473684210526315,
+            "f1": 0.7659574468085106,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 0.6666666666666666,
+            "recall": 0.16666666666666666,
+            "f1": 0.26666666666666666,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.64      0.95      0.77        19\n     disgust       0.67      0.17      0.27        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.90       110\n   macro avg       0.88      0.85      0.84       110\nweighted avg       0.90      0.90      0.88       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 5,
+      "retained_epoch": 2,
+      "checkpoint_sha256": "fedc22423e48fb35f9e5484a23de04772d4291b8284ffbf0d0940512e2a4d01c",
+      "hosted_checkpoint": "stage2/full_ft/fold_05/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 6,
+      "retained_epoch": 8,
+      "checkpoint_sha256": "8b8ae0f6d644c14281f6597693944d1996d616667dae20e205d9e3ce1b3e8d12",
+      "hosted_checkpoint": "stage2/full_ft/fold_06/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 7,
+      "retained_epoch": 13,
+      "checkpoint_sha256": "d8ed74b2ea6dacb3ed05740b31efa7717e592f0580c5524d50f89ebc08001d49",
+      "hosted_checkpoint": "stage2/full_ft/fold_07/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9090909090909091,
+        "uar": 0.9074074074074074,
+        "macro_f1": 0.9011752136752137,
+        "weighted_f1": 0.9010780885780886,
+        "per_class": {
+          "angry": {
+            "precision": 0.6551724137931034,
+            "recall": 1.0,
+            "f1": 0.7916666666666666,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 0.4444444444444444,
+            "f1": 0.6153846153846154,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.66      1.00      0.79        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      0.44      0.62        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.91       110\n   macro avg       0.94      0.91      0.90       110\nweighted avg       0.94      0.91      0.90       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 8,
+      "retained_epoch": 3,
+      "checkpoint_sha256": "fd9ccede530fc7615c24a24c377a4e152b6a5e581b3900c9746d7d23c00dc7f1",
+      "hosted_checkpoint": "stage2/full_ft/fold_08/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "full_ft",
+      "fold": 9,
+      "retained_epoch": 6,
+      "checkpoint_sha256": "b7077788dfc2071f2bd4f77f28769c0d151aaa593a55c100b8ebb76c81d44410",
+      "hosted_checkpoint": "stage2/full_ft/fold_09/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9454545454545454,
+        "uar": 0.9269005847953217,
+        "macro_f1": 0.9286195286195286,
+        "weighted_f1": 0.9442883379247017,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 0.8947368421052632,
+            "f1": 0.9444444444444444,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 0.8,
+            "recall": 0.6666666666666666,
+            "f1": 0.7272727272727273,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 0.8181818181818182,
+            "recall": 1.0,
+            "f1": 0.9,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            17,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      0.89      0.94        19\n     disgust       0.80      0.67      0.73        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       0.82      1.00      0.90        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.95       110\n   macro avg       0.94      0.93      0.93       110\nweighted avg       0.95      0.95      0.94       110\n"
+      },
+      "trainable_parameters": 85803270
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 0,
+      "retained_epoch": 32,
+      "checkpoint_sha256": "9728cbb3649903fcea9103b15d61e7b710108dc6785a57130538cdc421330e48",
+      "hosted_checkpoint": "stage2/linear_probe/fold_00/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.990909090909091,
+        "uar": 0.9916666666666667,
+        "macro_f1": 0.9912219912219912,
+        "weighted_f1": 0.9909153909153909,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1": 0.9743589743589743,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 0.9473684210526315,
+            "recall": 1.0,
+            "f1": 0.972972972972973,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            19,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      0.95      0.97        20\n       happy       1.00      1.00      1.00        21\n         sad       0.95      1.00      0.97        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.99       110\n   macro avg       0.99      0.99      0.99       110\nweighted avg       0.99      0.99      0.99       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 1,
+      "retained_epoch": 4,
+      "checkpoint_sha256": "7c8f0af401aeb8c35dbaca82c73aee1129364dd8b6a6e267f27079d7f1f1d053",
+      "hosted_checkpoint": "stage2/linear_probe/fold_01/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.7909090909090909,
+        "uar": 0.808688387635756,
+        "macro_f1": 0.7632132132132132,
+        "weighted_f1": 0.7390909090909092,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 0.9473684210526315,
+            "f1": 0.972972972972973,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 0.48717948717948717,
+            "recall": 0.9047619047619048,
+            "f1": 0.6333333333333333,
+            "support": 21
+          },
+          "sad": {
+            "precision": 0.9473684210526315,
+            "recall": 1.0,
+            "f1": 0.972972972972973,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      0.95      0.97        19\n     disgust       1.00      1.00      1.00        12\n        fear       0.00      0.00      0.00        20\n       happy       0.49      0.90      0.63        21\n         sad       0.95      1.00      0.97        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.79       110\n   macro avg       0.74      0.81      0.76       110\nweighted avg       0.71      0.79      0.74       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 2,
+      "retained_epoch": 17,
+      "checkpoint_sha256": "0b3c6d98b6caa180a424a7e22e6b08fa0bfd26c71c81589211392147d8375013",
+      "hosted_checkpoint": "stage2/linear_probe/fold_02/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 3,
+      "retained_epoch": 33,
+      "checkpoint_sha256": "5fef24b675bec012bb0705a8d2d809d86752bd100f1025278306b3db7d20c1b2",
+      "hosted_checkpoint": "stage2/linear_probe/fold_03/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9454545454545454,
+        "uar": 0.9422514619883041,
+        "macro_f1": 0.9348739495798318,
+        "weighted_f1": 0.9461420932009167,
+        "per_class": {
+          "angry": {
+            "precision": 0.9333333333333333,
+            "recall": 0.7368421052631579,
+            "f1": 0.8235294117647058,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 0.6875,
+            "recall": 0.9166666666666666,
+            "f1": 0.7857142857142857,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            11,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.93      0.74      0.82        19\n     disgust       0.69      0.92      0.79        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.95       110\n   macro avg       0.94      0.94      0.93       110\nweighted avg       0.95      0.95      0.95       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 4,
+      "retained_epoch": 41,
+      "checkpoint_sha256": "63931f652833e63e88f341a577a3cb2474d687dee641d9156c5c05ac6fa8e4b0",
+      "hosted_checkpoint": "stage2/linear_probe/fold_04/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9090909090909091,
+        "uar": 0.8611111111111112,
+        "macro_f1": 0.8462301587301587,
+        "weighted_f1": 0.8860930735930737,
+        "per_class": {
+          "angry": {
+            "precision": 0.6551724137931034,
+            "recall": 1.0,
+            "f1": 0.7916666666666666,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 0.16666666666666666,
+            "f1": 0.2857142857142857,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.66      1.00      0.79        19\n     disgust       1.00      0.17      0.29        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.91       110\n   macro avg       0.94      0.86      0.85       110\nweighted avg       0.94      0.91      0.89       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 5,
+      "retained_epoch": 40,
+      "checkpoint_sha256": "aa27590432b5cc399bb6bf487d539a975939414945676329671c05422094df5a",
+      "hosted_checkpoint": "stage2/linear_probe/fold_05/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.990909090909091,
+        "uar": 0.9916666666666667,
+        "macro_f1": 0.9912219912219912,
+        "weighted_f1": 0.9909153909153909,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1": 0.9743589743589743,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 0.9473684210526315,
+            "recall": 1.0,
+            "f1": 0.972972972972973,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            19,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      0.95      0.97        20\n       happy       1.00      1.00      1.00        21\n         sad       0.95      1.00      0.97        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.99       110\n   macro avg       0.99      0.99      0.99       110\nweighted avg       0.99      0.99      0.99       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 6,
+      "retained_epoch": 29,
+      "checkpoint_sha256": "3ae5aa91601dcd65df48ecbc9e83a5c5526dd8272edf2b594f08e5c2bbef5841",
+      "hosted_checkpoint": "stage2/linear_probe/fold_06/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9363636363636364,
+        "uar": 0.9385964912280702,
+        "macro_f1": 0.935233808452113,
+        "weighted_f1": 0.9343585896474119,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 0.631578947368421,
+            "f1": 0.7741935483870968,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 0.72,
+            "recall": 1.0,
+            "f1": 0.8372093023255814,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      0.63      0.77        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       0.72      1.00      0.84        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.94       110\n   macro avg       0.95      0.94      0.94       110\nweighted avg       0.95      0.94      0.93       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 7,
+      "retained_epoch": 9,
+      "checkpoint_sha256": "9f0b1c940e5fe303b287f7b5d35ad89020344210bc52bd259bad7ba32b0a5a64",
+      "hosted_checkpoint": "stage2/linear_probe/fold_07/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.8727272727272727,
+        "uar": 0.8755360623781677,
+        "macro_f1": 0.8711657487542617,
+        "weighted_f1": 0.8696367927902152,
+        "per_class": {
+          "angry": {
+            "precision": 0.7272727272727273,
+            "recall": 0.8421052631578947,
+            "f1": 0.7804878048780488,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 0.9230769230769231,
+            "recall": 1.0,
+            "f1": 0.96,
+            "support": 12
+          },
+          "fear": {
+            "precision": 0.85,
+            "recall": 0.85,
+            "f1": 0.85,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 0.8461538461538461,
+            "recall": 0.6111111111111112,
+            "f1": 0.7096774193548387,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 0.9047619047619048,
+            "recall": 0.95,
+            "f1": 0.926829268292683,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            17,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            1,
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            19
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.73      0.84      0.78        19\n     disgust       0.92      1.00      0.96        12\n        fear       0.85      0.85      0.85        20\n       happy       1.00      1.00      1.00        21\n         sad       0.85      0.61      0.71        18\n    surprise       0.90      0.95      0.93        20\n\n    accuracy                           0.87       110\n   macro avg       0.88      0.88      0.87       110\nweighted avg       0.87      0.87      0.87       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 8,
+      "retained_epoch": 13,
+      "checkpoint_sha256": "640443de1787115750d3e3df635557ee3819b993a60572de2debaa236ec60307",
+      "hosted_checkpoint": "stage2/linear_probe/fold_08/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "linear_probe",
+      "fold": 9,
+      "retained_epoch": 16,
+      "checkpoint_sha256": "0d1c2511d508947b3755f06e17a85d7f13ab0667599b060737c56fea65125126",
+      "hosted_checkpoint": "stage2/linear_probe/fold_09/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.8909090909090909,
+        "uar": 0.8666666666666667,
+        "macro_f1": 0.871554418868997,
+        "weighted_f1": 0.8849104859335039,
+        "per_class": {
+          "angry": {
+            "precision": 0.7037037037037037,
+            "recall": 1.0,
+            "f1": 0.8260869565217391,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 20
+          },
+          "happy": {
+            "precision": 0.84,
+            "recall": 1.0,
+            "f1": 0.9130434782608695,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            14,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.70      1.00      0.83        19\n     disgust       1.00      0.50      0.67        12\n        fear       1.00      0.70      0.82        20\n       happy       0.84      1.00      0.91        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.89       110\n   macro avg       0.92      0.87      0.87       110\nweighted avg       0.92      0.89      0.88       110\n"
+      },
+      "trainable_parameters": 4614
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 0,
+      "retained_epoch": 5,
+      "checkpoint_sha256": "929e4d5227716bf249c9184638e810ed7f8be5ef6b548ed1302d719ab38304c0",
+      "hosted_checkpoint": "stage2/adaptformer/fold_00/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 1,
+      "retained_epoch": 40,
+      "checkpoint_sha256": "a6f8aa4a67c51843814eb68fca8d6571d83d4df96f713bedf87d98eaf22fe1e0",
+      "hosted_checkpoint": "stage2/adaptformer/fold_01/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9818181818181818,
+        "uar": 0.9833333333333334,
+        "macro_f1": 0.983652312599681,
+        "weighted_f1": 0.9817529360591561,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 20
+          },
+          "happy": {
+            "precision": 0.9130434782608695,
+            "recall": 1.0,
+            "f1": 0.9545454545454546,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            18,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      0.90      0.95        20\n       happy       0.91      1.00      0.95        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.98       110\n   macro avg       0.99      0.98      0.98       110\nweighted avg       0.98      0.98      0.98       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 2,
+      "retained_epoch": 3,
+      "checkpoint_sha256": "570aea5c720b718b5e7a8615084826b2047c6208f643a2ebb185f902a880d2d7",
+      "hosted_checkpoint": "stage2/adaptformer/fold_02/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 3,
+      "retained_epoch": 20,
+      "checkpoint_sha256": "5bc9b6d61a10f6d27432d4d4c7c3835bcd79644961d6dc55e062bfd9a79460d1",
+      "hosted_checkpoint": "stage2/adaptformer/fold_03/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 4,
+      "retained_epoch": 51,
+      "checkpoint_sha256": "3f31c8b2ef542a3f742acec66ffe30822c98079617099e3d71eb880077ecf7e5",
+      "hosted_checkpoint": "stage2/adaptformer/fold_04/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9363636363636364,
+        "uar": 0.9078947368421053,
+        "macro_f1": 0.9114647082823337,
+        "weighted_f1": 0.9316902192055192,
+        "per_class": {
+          "angry": {
+            "precision": 0.75,
+            "recall": 0.9473684210526315,
+            "f1": 0.8372093023255814,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 0.8571428571428571,
+            "recall": 0.5,
+            "f1": 0.631578947368421,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.75      0.95      0.84        19\n     disgust       0.86      0.50      0.63        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.94       110\n   macro avg       0.93      0.91      0.91       110\nweighted avg       0.94      0.94      0.93       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 5,
+      "retained_epoch": 11,
+      "checkpoint_sha256": "93af5d2a7592379e4cd0a40dbadc696332453e32f8fbbcbb32770cf76ea4e559",
+      "hosted_checkpoint": "stage2/adaptformer/fold_05/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 6,
+      "retained_epoch": 5,
+      "checkpoint_sha256": "8b7822601cb0e918853bb5287e4ba03b672f029b04697ab06846815186fa70b5",
+      "hosted_checkpoint": "stage2/adaptformer/fold_06/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 7,
+      "retained_epoch": 25,
+      "checkpoint_sha256": "9616a08e70de9c9898b37abf306187e724669e19e158d17e41d00c53cc527659",
+      "hosted_checkpoint": "stage2/adaptformer/fold_07/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9454545454545454,
+        "uar": 0.9467836257309941,
+        "macro_f1": 0.9448067137540822,
+        "weighted_f1": 0.9452602166573458,
+        "per_class": {
+          "angry": {
+            "precision": 0.8571428571428571,
+            "recall": 0.9473684210526315,
+            "f1": 0.9,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 0.9230769230769231,
+            "recall": 1.0,
+            "f1": 0.96,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1": 0.9523809523809523,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            18,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.86      0.95      0.90        19\n     disgust       0.92      1.00      0.96        12\n        fear       1.00      0.90      0.95        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      0.83      0.91        18\n    surprise       0.91      1.00      0.95        20\n\n    accuracy                           0.95       110\n   macro avg       0.95      0.95      0.94       110\nweighted avg       0.95      0.95      0.95       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 8,
+      "retained_epoch": 7,
+      "checkpoint_sha256": "3887f51c1e4e4e4c8f8f49279695e6e09634c438e8c14876f350c3c8a89b304e",
+      "hosted_checkpoint": "stage2/adaptformer/fold_08/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "adaptformer",
+      "fold": 9,
+      "retained_epoch": 5,
+      "checkpoint_sha256": "b8e6af067a31cebcf0549765aaf96138e457819b0019647ba7be35caeb8d04fe",
+      "hosted_checkpoint": "stage2/adaptformer/fold_09/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9818181818181818,
+        "uar": 0.9833333333333334,
+        "macro_f1": 0.983652312599681,
+        "weighted_f1": 0.9817529360591561,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 20
+          },
+          "happy": {
+            "precision": 0.9130434782608695,
+            "recall": 1.0,
+            "f1": 0.9545454545454546,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            18,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      0.90      0.95        20\n       happy       0.91      1.00      0.95        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.98       110\n   macro avg       0.99      0.98      0.98       110\nweighted avg       0.98      0.98      0.98       110\n"
+      },
+      "trainable_parameters": 1194246
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 0,
+      "retained_epoch": 8,
+      "checkpoint_sha256": "f0a36b413430d1366151fc37f5aaff582eb3a833fd26680b956e8fc40487536a",
+      "hosted_checkpoint": "stage2/lora/fold_00/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 1,
+      "retained_epoch": 7,
+      "checkpoint_sha256": "98000ac07e754f157621ebb6fbdfbb8da70a46fae549b942580090e6b6b3d25a",
+      "hosted_checkpoint": "stage2/lora/fold_01/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 2,
+      "retained_epoch": 2,
+      "checkpoint_sha256": "ac913135609445c140255b48cfc208e12202f4e43afba1788a60c5fac617432c",
+      "hosted_checkpoint": "stage2/lora/fold_02/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 3,
+      "retained_epoch": 17,
+      "checkpoint_sha256": "43575dbc6d0f73663b1ec54c14849825ae56ce3976ed97f0740c251057859f3a",
+      "hosted_checkpoint": "stage2/lora/fold_03/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 4,
+      "retained_epoch": 39,
+      "checkpoint_sha256": "2b128947cc9a99da6c56c988b0987e8970e6f04b198b79d1efe482e534740082",
+      "hosted_checkpoint": "stage2/lora/fold_04/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9181818181818182,
+        "uar": 0.875,
+        "macro_f1": 0.8680851063829786,
+        "weighted_f1": 0.9014700193423597,
+        "per_class": {
+          "angry": {
+            "precision": 0.6785714285714286,
+            "recall": 1.0,
+            "f1": 0.8085106382978723,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.68      1.00      0.81        19\n     disgust       1.00      0.25      0.40        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.92       110\n   macro avg       0.95      0.88      0.87       110\nweighted avg       0.94      0.92      0.90       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 5,
+      "retained_epoch": 10,
+      "checkpoint_sha256": "ee95a6c5ff129ba63939ff5cc6084624b0e5bfd58e32b98947807d7f95a76b09",
+      "hosted_checkpoint": "stage2/lora/fold_05/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 6,
+      "retained_epoch": 8,
+      "checkpoint_sha256": "a08e07692b7ef1cfb0946936f306678aabbefcfda49707dcb0cb5128e7bfdb77",
+      "hosted_checkpoint": "stage2/lora/fold_06/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 7,
+      "retained_epoch": 12,
+      "checkpoint_sha256": "46beb76ace4e42a8481de5bb5b2de782eb60b6cb4ce6299494dae34cfb92bcea",
+      "hosted_checkpoint": "stage2/lora/fold_07/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.9818181818181818,
+        "uar": 0.9814814814814815,
+        "macro_f1": 0.9818627450980393,
+        "weighted_f1": 0.9817379679144385,
+        "per_class": {
+          "angry": {
+            "precision": 0.9047619047619048,
+            "recall": 1.0,
+            "f1": 0.95,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 0.8888888888888888,
+            "f1": 0.9411764705882353,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.90      1.00      0.95        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      0.89      0.94        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           0.98       110\n   macro avg       0.98      0.98      0.98       110\nweighted avg       0.98      0.98      0.98       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 8,
+      "retained_epoch": 5,
+      "checkpoint_sha256": "a1f8c7d9a95bddd6b6dd4d0b4f233b7e2458b8e69c5c98bbe10a3188603ff9b4",
+      "hosted_checkpoint": "stage2/lora/fold_08/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "kmufed",
+      "method": "lora",
+      "fold": 9,
+      "retained_epoch": 20,
+      "checkpoint_sha256": "bca3cf4369583aafee7789b9c9e7edd3263d1c717170672a13d78d7b0c1be394",
+      "hosted_checkpoint": "stage2/lora/fold_09/best.ckpt",
+      "metrics": {
+        "n": 110,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 1.0,
+        "uar": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "angry": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 19
+          },
+          "disgust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 12
+          },
+          "fear": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "happy": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 21
+          },
+          "sad": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 18
+          },
+          "surprise": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       1.00      1.00      1.00        19\n     disgust       1.00      1.00      1.00        12\n        fear       1.00      1.00      1.00        20\n       happy       1.00      1.00      1.00        21\n         sad       1.00      1.00      1.00        18\n    surprise       1.00      1.00      1.00        20\n\n    accuracy                           1.00       110\n   macro avg       1.00      1.00      1.00       110\nweighted avg       1.00      1.00      1.00       110\n"
+      },
+      "trainable_parameters": 152070
+    },
+    {
+      "stage": "ferplus",
+      "method": "full_ft",
+      "fold": null,
+      "retained_epoch": 28,
+      "checkpoint_sha256": "3094f103c17bd13558f960c22b91ed3316679cadeab88ba269d862019c4dd58a",
+      "hosted_checkpoint": "stage1/best.ckpt",
+      "metrics": {
+        "n": 2047,
+        "labels_scored": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accuracy": 0.93209574987787,
+        "uar": 0.8140172329205021,
+        "macro_f1": 0.8289812043522109,
+        "weighted_f1": 0.931335012523836,
+        "per_class": {
+          "angry": {
+            "precision": 0.8936170212765957,
+            "recall": 0.9230769230769231,
+            "f1": 0.9081081081081082,
+            "support": 273
+          },
+          "disgust": {
+            "precision": 0.6666666666666666,
+            "recall": 0.4444444444444444,
+            "f1": 0.5333333333333333,
+            "support": 18
+          },
+          "fear": {
+            "precision": 0.7307692307692307,
+            "recall": 0.6867469879518072,
+            "f1": 0.7080745341614907,
+            "support": 83
+          },
+          "happy": {
+            "precision": 0.9740990990990991,
+            "recall": 0.9686450167973124,
+            "f1": 0.9713644020213363,
+            "support": 893
+          },
+          "sad": {
+            "precision": 0.9240837696335078,
+            "recall": 0.9192708333333334,
+            "f1": 0.9216710182767625,
+            "support": 384
+          },
+          "surprise": {
+            "precision": 0.9209876543209876,
+            "recall": 0.9419191919191919,
+            "f1": 0.9313358302122348,
+            "support": 396
+          }
+        },
+        "confusion_matrix": [
+          [
+            252,
+            1,
+            3,
+            8,
+            6,
+            3
+          ],
+          [
+            6,
+            8,
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            57,
+            0,
+            9,
+            15
+          ],
+          [
+            8,
+            0,
+            0,
+            865,
+            10,
+            10
+          ],
+          [
+            12,
+            2,
+            8,
+            7,
+            353,
+            2
+          ],
+          [
+            2,
+            1,
+            10,
+            7,
+            3,
+            373
+          ]
+        ],
+        "report": "              precision    recall  f1-score   support\n\n       angry       0.89      0.92      0.91       273\n     disgust       0.67      0.44      0.53        18\n        fear       0.73      0.69      0.71        83\n       happy       0.97      0.97      0.97       893\n         sad       0.92      0.92      0.92       384\n    surprise       0.92      0.94      0.93       396\n\n    accuracy                           0.93      2047\n   macro avg       0.85      0.81      0.83      2047\nweighted avg       0.93      0.93      0.93      2047\n"
+      },
+      "trainable_parameters": 85803270
+    }
+  ]
+}
